@@ -1,0 +1,25 @@
+# TrueMark Certificate Forge v2.0 - Requirements
+# Python 3.8+
+
+# PDF Generation
+reportlab==4.0.7
+Pillow==10.1.0
+
+# QR Code Generation
+qrcode==7.4.2
+
+# Cryptography (Ed25519 signatures)
+# Install ONE of these:
+ed25519==1.5           # Preferred - pure Python implementation
+# OR
+cryptography==41.0.7   # Alternative - includes Ed25519 support
+
+# Optional: SVG support for guilloche patterns
+svglib==1.5.1
+
+# Optional: Enhanced image processing
+# Pillow already installed above
+
+# Development/Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
